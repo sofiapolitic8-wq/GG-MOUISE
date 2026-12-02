@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec.bak
+data/*.json
+data/*.tmp
+tools/scrcpy/*
+tools/platform-tools/*
+!tools/README.md
+.venv/
